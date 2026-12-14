@@ -62,3 +62,25 @@ body[data-lang=both] .page .wa .en{display:inline}
 @media(max-width:370px){.reader-pager{gap:5px}.dots{gap:2px}.dots button{min-width:22px;padding:5px}.controls button{min-width:29px}}
 @media(max-height:480px) and (orientation:landscape){header small,header p{display:none}header h1{font-size:19px}nav{margin:2px}nav button{min-height:25px;padding:3px 10px}.reader{gap:6px;padding:2px 10px;grid-template-columns:minmax(0,1fr) 235px}.reader-side{gap:6px}.reader-actions{gap:4px}.reader-actions .wa,.reader-actions button{padding:6px}.reader-side>.hint{display:none}}
 }
+
+@media screen {
+header .en{color:inherit}
+@media(max-width:740px) and (max-height:720px){
+.page:not(.cover):not(.full){min-height:0!important;padding:14px!important}
+.page h2{font-size:25px;margin:3px 0}
+body[data-lang=both] .page h2.en{font-size:19px;margin:2px 0 4px}
+.page p{font-size:14px;margin:3px 0;line-height:1.22}
+.page .kicker{font-size:10px;margin-bottom:3px}
+.page .rule{margin:5px auto}
+.page .photo{height:110px;margin:4px 0}
+.page .brand{height:48px;margin-bottom:3px}
+.page img[style]{max-height:130px!important;margin:4px auto!important}
+.page .order{gap:2px;margin:4px 0}
+.page .order label{font-size:12px}
+.page .order input,.page .order select{min-height:34px;padding:5px 6px}
+.page .wa{padding:7px;margin:4px 0}
+.page .small{font-size:11px;margin:3px 0}
+.page .sizes{margin:6px 0;gap:5px}.page .size{padding:5px 3px}
+.page .flavor{padding:4px 0}
+}
+}
