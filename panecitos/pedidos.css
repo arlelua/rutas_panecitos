@@ -1,0 +1,26 @@
+/* Compact bilingual multi-product order form. */
+.page.cart-page{padding:18px!important;justify-content:center;min-height:0!important;color:#4a281a}
+.cart-page h2{font-size:28px;margin:2px 0!important}.cart-page h2.en{font-size:21px!important}
+.cart-page .cart-caption{font-size:13px;line-height:1.2;margin:4px 0 8px}
+.cart-caption span,.cart-name span,.cart-label span,.cart-send span,.cart-note span{display:block}
+.cart-items{display:grid;gap:5px;margin:3px 0 6px}
+.cart-row{display:grid;grid-template-columns:minmax(0,1fr) 114px;gap:5px;align-items:center;text-align:left;padding:5px 0;border-bottom:1px solid #cdb087}
+.cart-name{font-weight:bold;font-size:14px;line-height:1.15;overflow-wrap:anywhere}.cart-name .en{font-weight:normal;font-size:12px;color:#80563d}
+.cart-step{display:grid;grid-template-columns:32px 42px 32px;gap:4px;align-items:center}
+.cart-step button{border:1px solid #c2a16f;border-radius:6px;background:#fff8e8;color:#632a17;font-size:21px;padding:0;line-height:1;height:34px;font-weight:bold}
+.cart-step button:disabled{opacity:.4}
+.cart-step input,.cart-branch{border:1px solid #c2a16f;border-radius:6px;background:#fffdf5;color:#41241b;font-size:16px;min-width:0;height:34px;padding:4px}
+.cart-step input{text-align:center;width:42px;appearance:textfield;-moz-appearance:textfield}
+.cart-step input::-webkit-inner-spin-button,.cart-step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.cart-total{padding:7px 5px;background:#ecd9b9;border-radius:6px;font-size:14px;font-weight:bold;line-height:1.25;margin:3px 0 6px}
+.cart-label{text-align:left;font-weight:bold;font-size:12px;line-height:1.2;margin:0 0 3px}
+.cart-label .es,.cart-label .en{display:inline}
+body[data-lang=both] .cart-label .en::before{content:" / "}
+.cart-branch{width:100%}
+.cart-page .cart-send{border:0;border-radius:8px;background:#245e43;color:#fff;width:100%;padding:8px;margin:7px 0 4px;font-size:14px;line-height:1.2;font-weight:bold}
+.cart-send:disabled{opacity:.45}
+.cart-page .cart-send .en{color:inherit;font-size:12px}
+.cart-page .cart-note{font-size:11px;line-height:1.2;margin:3px 0}
+body[data-lang=es] .cart-page .en,body[data-lang=en] .cart-page .es{display:none}
+body[data-lang=both] #quick .en::before{content:" / "}
+@media(max-height:720px) and (max-width:740px){.page.cart-page{padding:12px!important}.cart-page h2{font-size:24px}.cart-page h2.en{font-size:18px!important}.cart-items{gap:2px}.cart-row{padding:3px 0}.cart-name{font-size:13px}.cart-step button,.cart-step input,.cart-branch{height:31px}.cart-page .cart-caption{margin:2px 0 5px}.cart-total{padding:5px;margin:2px 0 4px}.cart-page .cart-send{padding:7px;margin:5px 0 2px}}
