@@ -5,3 +5,5 @@
 @media(prefers-reduced-motion:reduce){.page.turn{animation:none}}
 
 .photo.secondary{object-fit:contain;background:#532b1e}.cover .photo{object-position:center}
+
+.cover .photo{aspect-ratio:1.5;object-fit:contain;background:#572e1d}
